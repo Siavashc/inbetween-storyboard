@@ -18,7 +18,7 @@
       "action": "the light pulses once and holds",
       "camera": "push_in",
       "transition": "cut",
-      "on_screen_text": "Every film starts here.",
+      "on_screen_text": "Every film starts here",
       "vo": "",
       "notes": "Pure black except the point. No logo yet."
     },
@@ -109,7 +109,7 @@
       "action": "the name fades up and the dot grid settles",
       "camera": "static",
       "transition": "none",
-      "on_screen_text": "Inbetween. Ten skills for Claude Code.",
+      "on_screen_text": "Inbetween. Ten skills.",
       "vo": "",
       "notes": "Land on the name, nothing after it."
     }
