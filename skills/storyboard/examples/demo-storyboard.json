@@ -1,0 +1,117 @@
+{
+  "project": {
+    "title": "Inbetween — 20 second promo",
+    "format": "9:16",
+    "fps": 30,
+    "duration_s": 20.0,
+    "audience": "video makers and developers who use Claude Code",
+    "tone": "quiet confidence",
+    "takeaway": "Ten skills take an animation from brief to finished MP4"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start_s": 0.0,
+      "end_s": 1.5,
+      "shot_type": "wide",
+      "subject": "a single point of light on an empty stage",
+      "action": "the light pulses once and holds",
+      "camera": "push_in",
+      "transition": "cut",
+      "on_screen_text": "Every film starts here.",
+      "vo": "",
+      "notes": "Pure black except the point. No logo yet."
+    },
+    {
+      "id": 2,
+      "start_s": 1.5,
+      "end_s": 4.0,
+      "shot_type": "close",
+      "subject": "a hand drawing three rough frames on paper",
+      "action": "the third frame is drawn slightly faster than the first two",
+      "camera": "static",
+      "transition": "cut",
+      "on_screen_text": "",
+      "vo": "You know the shot. The work is between.",
+      "notes": "Paper texture, warm key light."
+    },
+    {
+      "id": 3,
+      "start_s": 4.0,
+      "end_s": 6.5,
+      "shot_type": "graphic",
+      "subject": "ten labelled blocks",
+      "action": "the blocks snap into a vertical timeline, one per beat",
+      "camera": "push_in",
+      "transition": "cut",
+      "on_screen_text": "10 skills. One pipeline.",
+      "vo": "",
+      "notes": "Green accent only on the active block."
+    },
+    {
+      "id": 4,
+      "start_s": 6.5,
+      "end_s": 9.5,
+      "shot_type": "medium",
+      "subject": "a character crossing a rooftop",
+      "action": "the character runs left to right as the camera follows",
+      "camera": "orbit",
+      "transition": "cut",
+      "on_screen_text": "",
+      "vo": "Storyboard writes the plan before a frame of code.",
+      "notes": "One orbit only; cheap orbits read as fake."
+    },
+    {
+      "id": 5,
+      "start_s": 9.5,
+      "end_s": 12.5,
+      "shot_type": "insert",
+      "subject": "captions dropping into the lower safe zone",
+      "action": "each line lands on the beat, one line at a time",
+      "camera": "static",
+      "transition": "cut",
+      "on_screen_text": "Captions that sit where thumbs don't.",
+      "vo": "",
+      "notes": "Show the safe-zone guide faintly, then remove it."
+    },
+    {
+      "id": 6,
+      "start_s": 12.5,
+      "end_s": 15.0,
+      "shot_type": "wide",
+      "subject": "two identical squares travelling the same distance",
+      "action": "the left square moves linearly, the right one eases",
+      "camera": "static",
+      "transition": "cut",
+      "on_screen_text": "Motion review catches the flat one.",
+      "vo": "",
+      "notes": "Both must be visible in the same frame."
+    },
+    {
+      "id": 7,
+      "start_s": 15.0,
+      "end_s": 18.0,
+      "shot_type": "close",
+      "subject": "the finished frame rendering, colours settling",
+      "action": "grain and colour settle into place over two seconds",
+      "camera": "pull_out",
+      "transition": "dissolve",
+      "on_screen_text": "",
+      "vo": "From brief to finished MP4 in one session.",
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "start_s": 18.0,
+      "end_s": 20.0,
+      "shot_type": "graphic",
+      "subject": "the product name on the green field",
+      "action": "the name fades up and the dot grid settles",
+      "camera": "static",
+      "transition": "none",
+      "on_screen_text": "Inbetween. Ten skills for Claude Code.",
+      "vo": "",
+      "notes": "Land on the name, nothing after it."
+    }
+  ]
+}
