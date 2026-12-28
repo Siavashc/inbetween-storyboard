@@ -1,6 +1,6 @@
 {
   "project": {
-    "title": "Inbetween — 20 second promo",
+    "title": "MotionKit — 20 second promo",
     "format": "9:16",
     "fps": 30,
     "duration_s": 20.0,
@@ -109,7 +109,7 @@
       "action": "the name fades up and the dot grid settles",
       "camera": "static",
       "transition": "none",
-      "on_screen_text": "Inbetween. Ten skills.",
+      "on_screen_text": "MotionKit. Ten skills.",
       "vo": "",
       "notes": "Land on the name, nothing after it."
     }

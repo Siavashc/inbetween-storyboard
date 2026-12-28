@@ -1,4 +1,4 @@
-# storyboard
+﻿# storyboard
 
 A Claude Code skill that turns an animation brief into a shot list with real timings, captions
 that fit a phone, and a voice budget that matches the clock. Output is two files: a machine
@@ -26,7 +26,7 @@ the one thing the viewer must remember.
 - The hook ends by 2.0s
 - One idea per shot; "and" means split the shot
 - Captions are 42 characters per line, two lines maximum, on screen at least 1.2s
-- Voice is 3.2 words per second — write to the clock
+- Voice is 3.2 words per second â€” write to the clock
 - Nothing longer than 8s or shorter than 0.6s
 - No three identical shot types in a row
 - The last 15% is the landing, never a new idea
@@ -36,7 +36,7 @@ the one thing the viewer must remember.
 ```bash
 cd skills/storyboard
 python scripts/validate_storyboard.py examples/demo-storyboard.json
-# Inbetween — 20 second promo — 9:16, 20.0s, 8 shots, 5 captioned, 25 words of VO
+# MotionKit â€” 20 second promo â€” 9:16, 20.0s, 8 shots, 5 captioned, 25 words of VO
 # OK
 ```
 
@@ -65,5 +65,6 @@ examples/                    a brief, its 20s board, and the readable table
 Free to use, modify and ship inside your own work, commercial included. Do not resell or
 redistribute the skill files themselves. See `LICENSE`.
 
-This is one skill from the Inbetween pack: storyboard, scene build, Remotion code, captions,
+This is one skill from the MotionKit pack: storyboard, scene build, Remotion code, captions,
 beat sync, motion review, export, assets, titles and project config.
+

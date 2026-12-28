@@ -4,7 +4,7 @@ The input a storyboard starts from. This one produced `demo-storyboard.json`.
 
 ---
 
-**What:** a 20 second vertical promo for Inbetween, a pack of ten Claude Code skills that make
+**What:** a 20 second vertical promo for MotionKit, a pack of ten Claude Code skills that make
 animated video.
 
 **Where it plays:** Instagram reels and the top of the landing page.

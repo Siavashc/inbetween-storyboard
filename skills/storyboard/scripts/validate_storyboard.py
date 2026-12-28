@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a storyboard.json against the Inbetween storyboard schema.
+"""Validate a storyboard.json against the MotionKit storyboard schema.
 
 Usage:
     python validate_storyboard.py storyboard.json [--json]

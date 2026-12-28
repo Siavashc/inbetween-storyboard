@@ -1,4 +1,4 @@
-# Inbetween — 20 second promo
+# MotionKit — 20 second promo
 
 **Format** 9:16 · **Length** 20.0s · **FPS** 30
 **Audience** video makers and developers who use Claude Code
@@ -14,7 +14,7 @@
 | 5 | 9.5 | 12.5 | insert | Captions land one line at a time in the safe zone | static | cut | Captions that sit where thumbs don't. | — |
 | 6 | 12.5 | 15.0 | wide | Two squares travel the same distance; one eases | static | cut | Motion review catches the flat one. | — |
 | 7 | 15.0 | 18.0 | close | The finished frame renders, colours settle | pull_out | dissolve | — | From brief to finished MP4 in one session. |
-| 8 | 18.0 | 20.0 | graphic | The product name fades up on the green field | static | none | Inbetween. Ten skills. | — |
+| 8 | 18.0 | 20.0 | graphic | The product name fades up on the green field | static | none | MotionKit. Ten skills. | — |
 
 ## Build notes
 
