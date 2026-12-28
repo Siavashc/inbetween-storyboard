@@ -26,7 +26,7 @@ the one thing the viewer must remember.
 - The hook ends by 2.0s
 - One idea per shot; "and" means split the shot
 - Captions are 42 characters per line, two lines maximum, on screen at least 1.2s
-- Voice is 3.2 words per second â€” write to the clock
+- Voice is 3.2 words per second — write to the clock
 - Nothing longer than 8s or shorter than 0.6s
 - No three identical shot types in a row
 - The last 15% is the landing, never a new idea
@@ -36,7 +36,7 @@ the one thing the viewer must remember.
 ```bash
 cd skills/storyboard
 python scripts/validate_storyboard.py examples/demo-storyboard.json
-# MotionKit â€” 20 second promo â€” 9:16, 20.0s, 8 shots, 5 captioned, 25 words of VO
+# MotionKit — 20 second promo — 9:16, 20.0s, 8 shots, 5 captioned, 25 words of VO
 # OK
 ```
 
