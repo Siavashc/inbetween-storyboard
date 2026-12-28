@@ -9,6 +9,15 @@ returns something a build step can consume, and refuses the boards that would fa
 
 ## Install
 
+**As a plugin (Claude Code):**
+
+```bash
+claude plugin marketplace add Siavashc/inbetween-storyboard
+claude plugin install storyboard@motionkit
+```
+
+**As plain files:**
+
 ```bash
 cp -r skills/storyboard ~/.claude/skills/storyboard        # macOS / Linux
 ```

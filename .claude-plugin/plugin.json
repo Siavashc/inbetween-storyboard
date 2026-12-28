@@ -1,0 +1,11 @@
+{
+  "name": "storyboard",
+  "version": "1.0.0",
+  "description": "Turn an animation brief into a validated, timed storyboard for Claude Code.",
+  "author": {
+    "name": "Siavashc",
+    "url": "https://getmotionkit.web.app/"
+  },
+  "homepage": "https://getmotionkit.web.app/free",
+  "license": "See LICENSE"
+}

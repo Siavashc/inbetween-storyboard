@@ -1,0 +1,15 @@
+{
+  "name": "motionkit",
+  "owner": {
+    "name": "Siavashc",
+    "url": "https://getmotionkit.web.app/"
+  },
+  "plugins": [
+    {
+      "name": "storyboard",
+      "source": "./",
+      "description": "Brief to shot list with exact timings, caption limits and a voice budget, validated before you render.",
+      "version": "1.0.0"
+    }
+  ]
+}
