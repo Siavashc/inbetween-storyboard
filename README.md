@@ -1,5 +1,7 @@
 ﻿# storyboard
 
+[![listed on skills.pub](https://skills.pub/api/claim/badge?repo=Siavashc%2Finbetween-storyboard)](https://skills.pub/en/repo/Siavashc/inbetween-storyboard)
+
 A Claude Code skill that turns an animation brief into a shot list with real timings, captions
 that fit a phone, and a voice budget that matches the clock. Output is two files: a machine
 readable `storyboard.json` and a `storyboard.md` table a human can read.
