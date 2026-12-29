@@ -7,6 +7,8 @@ readable `storyboard.json` and a `storyboard.md` table a human can read.
 Most "storyboard" prompts return vibes: *wide shot, then montage, then close up*. This one
 returns something a build step can consume, and refuses the boards that would fail in public.
 
+> **Install in one line:** `cp -r skills/storyboard ~/.claude/skills/` — or as a plugin: `claude plugin marketplace add Siavashc/inbetween-storyboard`.
+
 ## Install
 
 **As a plugin (Claude Code):**
@@ -68,6 +70,12 @@ scripts/validate_storyboard.py
 tests/run_tests.py
 examples/                    a brief, its 20s board, and the readable table
 ```
+
+## The rest of the pipeline
+
+The paid pack adds scene build, a Remotion scaffold with frame-count checks, captions with a reading-speed limit, beat sync, motion review, export, asset prep, title cards and project config.
+
+If you only want to test one idea from it: the free [caption length and reading-time checker](https://getmotionkit.web.app/tools/caption-length) runs the same limits in your browser, no signup.
 
 ## Licence
 
